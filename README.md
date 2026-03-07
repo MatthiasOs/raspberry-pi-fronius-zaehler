@@ -105,7 +105,7 @@ In dem Fall, wurde ein PV-Erzeuger (Variante 1) eingebunden:
 # Fehleranalyse
 Vom Pi selbst testen
 ```
-nc -zv 0.0.0.0 1502
+nc -zv 0.0.0.0 <port>
 ```
 Zum Testen ob der Modbus Server von außen erreichbar ist, von einem anderen Rechner im Netzwerk in der AdminShell folgendes ausführen:
 ```
